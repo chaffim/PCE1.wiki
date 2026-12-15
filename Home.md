@@ -37,6 +37,23 @@ Para cursar a disciplina, é necessário ter sido aprovado em **pelo menos uma**
 
 ---
 
+## Tutoriais sobre Aplicações Computacionais (QUCS e Octave)
+
+### Simulação de Circuitos com QUCS (4 Tutoriais)
+
+Para auxiliar na preparação dos experimentos e na validação teórica das práticas de laboratório, está disponível a **Apostila com Resoluções de Exercícios usando QUCS e Octave** (elaborada pelo Prof. Euler Garcia e pelo tutor Dario Descartes), voltada às disciplinas de Teoria e Prática de Circuitos Eletrônicos 1 (TCE1/PCE1).
+
+O material reúne orientações passo a passo para montagem de esquemáticos e configuração de simulações no QUCS com posterior análise de resultados e validação didática no Octave (antes da execução em bancada), e apresenta resoluções passo a passo divididas em quatro tutoriais práticos:
+
+1. **Potência DC e Análise de Correntes de Malha;**
+2. **Simulação DC com Varredura de Parâmetros e Análise das Tensões Nodais;**
+3. **Aplicação da Transformada de Laplace e Função Degrau;**
+4. **Regime Permanente Senoidal e Defasagem entre Ondas.**
+
+> **Acesse a apostila completa:** [Tutoriais sobre Aplicações Computacionais – QUCS e Octave (PDF)](https://github.com/chaffim/PCE1/blob/main/docs/4_Tutoriais_TCE1_PCE1_QUCS.pdf)
+
+---
+
 
 ### FGA0069 - Prática de Circuitos Eletrônicos 1:
 
