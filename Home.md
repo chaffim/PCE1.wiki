@@ -9,14 +9,15 @@
 
 ---
 
-
-> **Prof. Marcus Chaffim** - [UnB](https://www.unb.br/) | [FCTE](https://fcte.unb.br/) | [Engenharia Eletrônica](https://eletronica.unb.br/) | [SIGAA](https://sigaa.unb.br/sigaa/public/docente/portal.jsf?siape=1901903) | [GitHub](https://github.com/chaffim/unb)
-
->> LinkedIn -- [Marcus Chaffim](https://www.linkedin.com/in/chaffim/?locale=en-US)  
->> Google Acadêmico -- [Prof. Marcus Chaffim](https://scholar.google.com.br/citations?user=Dp-Z0gcAAAAJ&hl=pt-BR)  
->> ORCID -- https://orcid.org/0000-0001-5876-9910  
->> Linktree -- [Marcus Chaffim (demais links)](https://linktr.ee/chaffim)  
-
+###  Prof. Dr. Marcus Chaffim 
+>
+>[GitHub](https://github.com/chaffim/unb/) [Wiki](https://github.com/chaffim/unb/wiki) | [Lattes](http://lattes.cnpq.br/1524924375222848) | [ORCID](https://orcid.org/0000-0001-5876-9910) | [SIGAA](https://sigaa.unb.br/sigaa/public/docente/portal.jsf?siape=1901903)
+>> 
+>> Google Acadêmico -- [Prof. Marcus Chaffim](https://scholar.google.com.br/citations?user=Dp-Z0gcAAAAJ&hl=pt-BR)   
+>> LinkedIn -- [Marcus Chaffim](https://www.linkedin.com/in/chaffim/?locale=en-US)   
+>> Linktree -- [Marcus Chaffim (demais links)](https://linktr.ee/chaffim)
+>
+> [UnB](https://www.unb.br/) | [FCTE](https://fcte.unb.br/) | [Engenharia Eletrônica](https://eletronica.unb.br/) 
 
 ---
 
@@ -55,6 +56,6 @@ O material reúne orientações passo a passo para montagem de esquemáticos e c
 ---
 
 
-### FGA0069 - Prática de Circuitos Eletrônicos 1:
+### FGA0069 - Prática de Circuitos Eletrônicos 1
 
 [PCE1](https://github.com/chaffim/PCE1)
